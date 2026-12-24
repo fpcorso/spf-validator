@@ -7,7 +7,7 @@ authors = [
 ]
 readme = "README.md"
 license = {text = "MIT License"}
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 keywords = ["spf", "sender policy framework", "email"]
 dependencies = [
     "dnspython>=2.5,<2.9"
