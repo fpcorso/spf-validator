@@ -2,6 +2,10 @@ name: Deploy Test Release
 on:
   release:
     types: [published]
+
+permissions:
+  contents: read
+
 jobs:
   test-deploy:
     runs-on: "ubuntu-latest"
